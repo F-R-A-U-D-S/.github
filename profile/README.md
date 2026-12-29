@@ -46,5 +46,4 @@ SHAP values turn each XGBoost flag into reasons like "Merchant rarely used" or "
 The models are trained on synthetic transactions, not real customer data.
 
 📊 [Project presentation (PowerPoint)](https://github.com/user-attachments/files/27450698/FRAUDS.Elaboration.Defense.pptx)
-[FRAUDS Elaboration Defense.pptx](https://github.com/user-attachments/files/27450698/FRAUDS.Elaboration.Defense.pptx)
 
