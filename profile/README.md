@@ -5,8 +5,8 @@
 F.R.A.U.D.S is a full-stack fraud detection platform built as a capstone project at Sheridan College. It combines machine learning, anomaly detection and hand-written rules, then explains each flag in plain language so a reviewer knows where to look first.
 
 🏆 Recognition
-Winner, Data Analytics category: Sheridan College Computer Science Capstone Showcase, 2026
-Featured in the Sheridan Newsroom: [read the article](https://www.sheridancollege.ca/newsroom/articles/science-technology/2026-computer-science-degree-capstone-showcase) (May 5, 2026)
+- Winner, Data Analytics category: Sheridan College Computer Science Capstone Showcase, 2026
+- Featured in the Sheridan Newsroom: [read the article](https://www.sheridancollege.ca/newsroom/articles/science-technology/2026-computer-science-degree-capstone-showcase) (May 5, 2026)
 
 ## How it works
 
