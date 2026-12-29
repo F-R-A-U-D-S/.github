@@ -9,6 +9,14 @@ F.R.A.U.D.S (Financial Retrospective Analytics and User Decision System) is a fu
 - **Winner, Data Analytics category:** Sheridan College Computer Science Capstone Showcase, 2026
 - **Featured in the Sheridan Newsroom:** [read the article](https://www.sheridancollege.ca/newsroom/articles/science-technology/2026-computer-science-degree-capstone-showcase) (May 5, 2026)
 
+<p align="center">
+  <a href="https://www.sheridancollege.ca/newsroom/articles/science-technology/2026-computer-science-degree-capstone-showcase">
+    <img src="https://raw.githubusercontent.com/F-R-A-U-D-S/.github/main/profile/sheridan-article.png" alt="Sheridan Newsroom article section about F.R.A.U.D.S" width="650">
+  </a>
+  <br>
+  <sub>From the Sheridan Newsroom. Article by Jon Kuiperij, photo by Marianne Sy-Lucero.</sub>
+</p>
+
 ## How it works
 
 ```mermaid
