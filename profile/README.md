@@ -60,3 +60,7 @@ The models are trained on synthetic transactions, not real customer data.
 
 📊 [Project presentation (PowerPoint)](https://github.com/user-attachments/files/27450698/FRAUDS.Elaboration.Defense.pptx)
 
+
+## Team
+
+Built by Tauheed Attar, Mat Nocera-Iozzo and Marko Tanasijevic.
